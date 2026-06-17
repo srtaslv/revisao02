@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+<body>
+ {% if erro %}  
+    <p style="color:red;">{{ erro }}</p>
+ {% endif %}
+
+ <form method="POST">
+     {% csrf_token %}
+
+     <label>Nome:</label><br>
+     <input type="text" name="nome"><br><br>
+
+     <label>Email:</label><br>
+     <input type="text" name="email"><br><br>
+
+     <label>Data de Nascimento:</label><br>
+     <input type="date" name="data_nascimento"><br><br>
+
+     <button type="submit">Cadastrar</button>
+
+    </form>
+
+</body>
+</html>
